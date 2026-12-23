@@ -1,0 +1,82 @@
+[
+  {
+    "name": "OpenJij",
+    "url": "https://github.com/Jij-Inc/OpenJij",
+    "method": "Simulated quantum annealing",
+    "role": "Sampler",
+    "description": "Use SQASampler to vary the number of coupled Suzuki–Trotter slices in a transverse-field Ising simulation.",
+    "source": "https://github.com/Jij-Inc/OpenJij/blob/main/openjij/sampler/sqa_sampler.py"
+  },
+  {
+    "name": "pqblocks-anneal-sqa",
+    "url": "https://github.com/PQBlocks/simulated-quantum-annealing",
+    "method": "Simulated quantum annealing",
+    "role": "Sampler",
+    "description": "Run path-integral Monte Carlo on coupled replicas of an Ising model using a Numba CPU kernel.",
+    "source": "https://pqblocks.github.io/packages/anneal-sqa/"
+  },
+  {
+    "name": "localquantumannealing",
+    "url": "https://github.com/josephbowles/localquantumannealing",
+    "method": "Local quantum annealing",
+    "role": "Solver",
+    "description": "Minimise Ising energy by gradient descent over a product-state approximation to quantum annealing.",
+    "source": "https://arxiv.org/abs/2108.08064"
+  },
+  {
+    "name": "Variational Neural Annealing",
+    "url": "https://github.com/VectorInstitute/VariationalNeuralAnnealing",
+    "method": "Variational quantum annealing",
+    "role": "Research code",
+    "description": "Reproduce the authors’ quantum annealing experiments with recurrent neural network wave functions on spin glasses.",
+    "source": "https://arxiv.org/abs/2101.10154"
+  },
+  {
+    "name": "pqblocks-bifurcation",
+    "url": "https://github.com/PQBlocks/simulated-bifurcation",
+    "method": "Simulated bifurcation",
+    "role": "Solver",
+    "description": "Compare ballistic and discrete oscillator dynamics on the same dense Ising or QUBO instance.",
+    "source": "https://pqblocks.github.io/packages/bifurcation/"
+  },
+  {
+    "name": "pqblocks-sparse-bifurcation",
+    "url": "https://github.com/PQBlocks/sparse-bifurcation",
+    "method": "Simulated bifurcation",
+    "role": "Solver",
+    "description": "Use discrete bifurcation with compressed sparse row storage when most pairs of spins are uncoupled.",
+    "source": "https://pqblocks.github.io/packages/sparse-bifurcation/"
+  },
+  {
+    "name": "Simulated Bifurcation for Python",
+    "url": "https://github.com/bqth29/simulated-bifurcation-algorithm",
+    "method": "Simulated bifurcation",
+    "role": "Solver",
+    "description": "Express a quadratic objective in Python and run coupled oscillator trajectories in PyTorch on a CPU or GPU.",
+    "source": "https://github.com/bqth29/simulated-bifurcation-algorithm/blob/main/README.md"
+  },
+  {
+    "name": "SpinGlassPEPS.jl",
+    "url": "https://github.com/euro-hpc-pl/SpinGlassPEPS.jl",
+    "method": "Tensor network contraction",
+    "role": "Solver",
+    "description": "Use projected entangled pair states to guide a branch-and-bound search for low-energy spin configurations on quasi-2D graphs.",
+    "source": "https://euro-hpc-pl.github.io/SpinGlassPEPS.jl/dev/"
+  },
+  {
+    "name": "pqblocks-qiea",
+    "url": "https://github.com/PQBlocks/quantum-inspired-evolutionary",
+    "method": "Quantum-inspired evolution",
+    "role": "Solver",
+    "description": "Sample binary candidates and rotate the probability amplitudes of each simulated Q-bit towards the best observed solution.",
+    "source": "https://github.com/PQBlocks/quantum-inspired-evolutionary/blob/main/README.md"
+  },
+  {
+    "name": "qpso",
+    "url": "https://github.com/ngroup/qpso",
+    "method": "Quantum particle swarm",
+    "role": "Solver",
+    "description": "Optimise a bounded continuous function with the QDPSO particle update derived from a delta potential well.",
+    "source": "https://github.com/ngroup/qpso/blob/master/README.md"
+  }
+]
