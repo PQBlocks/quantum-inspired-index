@@ -13,7 +13,7 @@
     "method": "Simulated quantum annealing",
     "role": "Sampler",
     "description": "Run path-integral Monte Carlo on coupled replicas of an Ising model using a Numba CPU kernel.",
-    "source": "https://pqblocks.github.io/packages/anneal-sqa/"
+    "source": "https://docs.pqblocks.org/packages/anneal-sqa/"
   },
   {
     "name": "localquantumannealing",
@@ -37,7 +37,7 @@
     "method": "Simulated bifurcation",
     "role": "Solver",
     "description": "Compare ballistic and discrete oscillator dynamics on the same dense Ising or QUBO instance.",
-    "source": "https://pqblocks.github.io/packages/bifurcation/"
+    "source": "https://docs.pqblocks.org/packages/bifurcation/"
   },
   {
     "name": "pqblocks-sparse-bifurcation",
@@ -45,7 +45,7 @@
     "method": "Simulated bifurcation",
     "role": "Solver",
     "description": "Use discrete bifurcation with compressed sparse row storage when most pairs of spins are uncoupled.",
-    "source": "https://pqblocks.github.io/packages/sparse-bifurcation/"
+    "source": "https://docs.pqblocks.org/packages/sparse-bifurcation/"
   },
   {
     "name": "Simulated Bifurcation for Python",
